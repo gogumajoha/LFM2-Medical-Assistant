@@ -1,0 +1,36 @@
+## sample_conversation.json
+
+[
+  {
+    "role": "user",
+    "content": "I have a severe peanut allergy, so I'm always careful with food."
+  },
+  {
+    "role": "assistant",
+    "content": "Understood. I will keep your peanut allergy in mind for all medical advice."
+  },
+  {
+    "role": "user",
+    "content": "Every springtime, my nose gets very itchy and I sneeze a lot."
+  },
+  {
+    "role": "assistant",
+    "content": "That sounds like seasonal rhinitis. You might need an antihistamine during spring."
+  },
+  {
+    "role": "user",
+    "content": "I've used Cetirizine before, and it worked well for my itchy nose."
+  },
+  {
+    "role": "assistant",
+    "content": "Cetirizine is a common antihistamine. It is effective for allergic rhinitis symptoms."
+  }
+]
+
+## input senario
+
+My nose is starting to itch again today.
+I just took a new medicine called Ibuprofen for my headache.
+Wait, can I take this Ibuprofen with the Cetirizine I mentioned earlier?
+Is there any peanut oil in Ibuprofen?
+Based on our talk, what are the two medicines I'm using now?

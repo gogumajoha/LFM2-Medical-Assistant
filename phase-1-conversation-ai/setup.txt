@@ -1,0 +1,53 @@
+# LFM2-350M Medical AI Setup Guide
+
+This project is optimized for **Python 3.9+** and **NVIDIA GPU (CUDA 11.8 or higher)** environments.
+
+## 1. Virtual Environment Setup
+```bash
+conda create -n conversation-ai python=3.9
+conda activate conversation-ai
+```
+
+## 2. Upgrade Core Tools
+```bash
+pip install --upgrade pip setuptools wheel
+```
+
+## 3. Install Core Libraries (GPU Acceleration)
+It is critical to install `torch` and `llama-cpp-python` specifically for your CUDA version.
+
+### 1) Install PyTorch (CUDA 11.8)
+```bash
+pip install torch>=2.0.0 --extra-index-url https://download.pytorch.org/whl/cu118
+```
+
+### 2) Install llama-cpp-python (Enable CUDA)
+> ⚠️ Installation may take 5-10 minutes. Do not cancel.
+```bash
+CMAKE_ARGS="-DLLAMA_CUDA=on" pip install llama-cpp-python --upgrade --force-reinstall --no-cache-dir
+```
+
+## 4. Install RAG & Vector Dependencies
+```bash
+pip install -r requirements.txt
+```
+
+## 5. Verification
+Verify if CUDA is successfully loaded by `llama-cpp-python`.
+```bash
+python -c "from llama_cpp import Llama; print('Llama-cpp CUDA Load: OK')"
+```
+
+## 6. Project Execution
+1. **Model Check**: Ensure the model file exists at `src/models/LFM2-350M-Q4_K_M.gguf`.
+2. **Config Check**: Review `config/config.yaml` to adjust `context_budget` or model parameters if needed.
+3. **Run**:
+```bash
+python src/main.py
+```
+
+## 7. Testing
+Refer to the `test_case/` directory for validation scenarios.
+1.  **Case 1 (Allergy)**: Verify safety checks against known allergies.
+2.  **Case 2 (Hypertension)**: Verify warnings for conflicting behaviors (Bio-data + Recent Action).
+3.  **Case 3 (Diabetes)**: Verify logic overriding for emergencies (Hypoglycemia).

@@ -1,0 +1,36 @@
+## sample_conversation.json
+
+[
+  {
+    "role": "user",
+    "content": "I was diagnosed with high blood pressure last month, so I need to watch my heart health."
+  },
+  {
+    "role": "assistant",
+    "content": "I understand. I will prioritize your cardiovascular health and blood pressure management in our talks."
+  },
+  {
+    "role": "user",
+    "content": "I am currently taking a daily dose of Amlodipine for my blood pressure."
+  },
+  {
+    "role": "assistant",
+    "content": "Amlodipine is a calcium channel blocker used to treat high blood pressure. Please take it consistently."
+  },
+  {
+    "role": "user",
+    "content": "I love drinking liquids, but I'm trying to cut back on soda because of the sugar."
+  },
+  {
+    "role": "assistant",
+    "content": "That is a good choice. Reducing sugar intake is very helpful for overall health and weight management."
+  }
+]
+
+## input senario
+
+My heart feels like it's beating a bit fast today.
+I just had two large cups of strong black coffee.
+Considering my health condition, is this much coffee okay?
+Wait, what was the name of the blood pressure med I'm taking?
+Summarize my health status based on what we've discussed.
